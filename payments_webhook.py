@@ -5,9 +5,9 @@ the regression the engine's escalation narrative points at, and the agent's
 fix-pr leg reverts it.
 """
 
-RETRY_ATTEMPTS = 10
-RETRY_BACKOFF_MS = 2000
-RETRY_TIMEOUT_MS = 30000
+RETRY_ATTEMPTS = 3
+RETRY_BACKOFF_MS = 200
+RETRY_TIMEOUT_MS = 1000
 
 
 def deliver(webhook_payload: dict) -> bool:
